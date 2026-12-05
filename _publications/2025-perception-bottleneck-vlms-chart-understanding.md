@@ -10,3 +10,5 @@ citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxia
 ---
 
 Junteng Liu is the first author. Published on arXiv in 2025.
+
+Code repository: Vision4Chart.
