@@ -42,7 +42,7 @@ My research focuses on natural language processing and machine learning.
 
 ## Publications
 
-(also available on the [Publications](/publications/) page)
+(also available on the [Publications](publications/) page)
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, arXiv)
    - *First author.* Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
