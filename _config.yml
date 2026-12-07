@@ -5,7 +5,7 @@ title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic homepage"
 url                      : https://fjordagentfascinate.github.io
-baseurl                  : "/LJT-Homepage/"
+baseurl                  : "/LJT-Homepage"
 repository               : "fjordagentfascinate/LJT-Homepage"
 
 author:
